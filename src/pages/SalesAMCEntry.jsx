@@ -50,7 +50,7 @@ export default function SalesAMCEntry() {
   };
 
   useEffect(() => {
-    if (invData) setInvoiceNo(`${invData.invoice_prefix || ""}${invData.invno || ""}`);
+    if (invData) setInvoiceNo(`${invData.invno || ""}`);
   }, [invData]);
 
   const companyState  = invData?.company_state?.toUpperCase() || "";
@@ -95,7 +95,7 @@ export default function SalesAMCEntry() {
       <GlobalStyles />
       <Toast toast={toast} />
 
-      <TopBar invoiceNo={invoiceNo} onSave={handleSave} onCancel={handleCancel} saving={saving} />
+      <TopBar onSave={handleSave} onCancel={handleCancel} saving={saving} />
 
       <div style={{ maxWidth: 1400, margin: "0 auto", padding: "24px 20px", display: "flex", flexDirection: "column", gap: 20 }}>
 
