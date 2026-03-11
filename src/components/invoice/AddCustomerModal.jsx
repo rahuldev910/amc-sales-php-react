@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const FIELD = (label, key, type = "text", placeholder = "", required = false) => ({ label, key, type, placeholder, required });
+//const FIELD = (label, key, type = "text", placeholder = "", required = false) => ({ label, key, type, placeholder, required });
 
 const GST_TYPES = ["REGISTER", "UNREGISTER", "CONSUMER", "COMPOSITE", "EXEMPTED"];
 

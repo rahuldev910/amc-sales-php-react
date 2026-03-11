@@ -9,7 +9,7 @@ export default function SerialNumberModal({ qty, existingSerials = [], onSave, o
 
   useEffect(() => {
     setSerials(Array.from({ length: count }, (_, i) => existingSerials[i] || ""));
-  }, [count]);
+  }, [count,existingSerials]);
 
   const updateSerial = (idx, val) =>
     setSerials((prev) => prev.map((s, i) => (i === idx ? val : s)));
